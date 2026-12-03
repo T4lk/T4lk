@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg?v=3" alt="Talk" width="100%" />
+  <img src="assets/banner.svg?v=4" alt="Talk" width="100%" />
 </p>
 
 <p align="center">
@@ -10,20 +10,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/T4lk/noxx"><img src="assets/nowplaying.svg?v=3" alt="now building: noxx" width="100%" /></a>
+  <a href="https://github.com/T4lk/noxx"><img src="assets/nowplaying.svg?v=4" alt="now building: noxx" width="100%" /></a>
 </p>
-
-```rust
-let talk = Dev {
-    writes: ["Rust", "C++"],
-    likes:  [
-        "snappy native UIs",
-        "audio",
-        "game internals",
-    ],
-    runs:   "Arch Linux",
-    status: Status::Shipping,
-};
-```
-
-<p align="center"><sub>── made with too much coffee and not enough sleep ──</sub></p>

@@ -1,19 +1,25 @@
-<h1 align="center">hi, i'm T4lk 👋</h1>
-
 <p align="center">
-  i build fast desktop apps in <b>Rust</b> and like poking at how games work under the hood.
+  <img src="assets/banner.svg" alt="T4lk" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/rust-19191B?style=for-the-badge&logo=rust&logoColor=ECECF0&labelColor=0C0C0D&color=19191B" />
+  <img src="https://img.shields.io/badge/c++-19191B?style=for-the-badge&logo=cplusplus&logoColor=ECECF0&labelColor=0C0C0D&color=19191B" />
+  <img src="https://img.shields.io/badge/gpui-19191B?style=for-the-badge&logoColor=ECECF0&labelColor=0C0C0D&color=19191B" />
+  <img src="https://img.shields.io/badge/arch-19191B?style=for-the-badge&logo=archlinux&logoColor=ECECF0&labelColor=0C0C0D&color=19191B" />
 </p>
 
----
+<p align="center">
+  <a href="https://github.com/T4lk/noxx"><img src="assets/nowplaying.svg" alt="now building: noxx" width="100%" /></a>
+</p>
 
-### 🎧 currently working on
+```rust
+let t4lk = Dev {
+    writes: ["Rust", "C++"],
+    likes:  ["native UIs that feel instant", "audio DSP", "game internals"],
+    runs:   "Arch Linux",
+    status: Status::Shipping,
+};
+```
 
-**[noxx](https://github.com/T4lk/noxx)** — a fast desktop music player for SoundCloud, YouTube and YouTube Music.
-Moving it from Tauri to a native [GPUI](https://www.gpui.rs/) shell with its own symphonia + cpal audio engine.
+<p align="center"><sub>── made with too much coffee and not enough sleep ──</sub></p>

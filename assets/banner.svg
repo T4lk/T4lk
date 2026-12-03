@@ -6,10 +6,10 @@
   <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#ECECF0" opacity=".06"/></pattern>
   <clipPath id="card"><rect width="900" height="280" rx="18"/></clipPath>
   <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-  <mask id="nameMask"><text x="450.0" y="118" text-anchor="middle" class="name" fill="#fff">T4lk</text></mask>
+  <mask id="nameMask"><text x="450.0" y="118" text-anchor="middle" class="name" fill="#fff">Talk<tspan fill="#000">::new()</tspan></text></mask>
 </defs>
 <style>
-  .name{font:800 84px -apple-system,'Segoe UI',Ubuntu,Inter,Helvetica,Arial,sans-serif;letter-spacing:-2px}
+  .name{font:800 76px ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:-3px}
   text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace}
   .tag{font-size:15px;fill:#8B8B91;letter-spacing:.3px}
   .meta{font-size:11px;fill:#6A6A70;letter-spacing:2.5px}
@@ -33,7 +33,7 @@
 <g class="rise">
   <text x="40" y="38" class="meta">// HELLO, WORLD</text>
   <text x="860" y="38" text-anchor="end" class="meta"><tspan class="dot" fill="#ECECF0">●</tspan> ONLINE</text>
-  <text x="450.0" y="118" text-anchor="middle" class="name" fill="#ECECF0">T4lk</text>
+  <text x="450.0" y="118" text-anchor="middle" class="name" fill="#ECECF0">Talk<tspan fill="#6A6A70">::</tspan><tspan fill="#8B8B91">new</tspan><tspan fill="#6A6A70">()</tspan></text>
   <g mask="url(#nameMask)"><rect class="sweep" x="0" y="40" width="160" height="100" fill="url(#shine)" opacity=".55" transform="skewX(-20)"/></g>
 </g>
 <g class="tag"><text class="t0" x="450.0" y="164" text-anchor="middle">rust · gpui · native desktop apps</text><text class="t1" x="450.0" y="164" text-anchor="middle">building noxx — a music player that stays out of your way</text><text class="t2" x="450.0" y="164" text-anchor="middle">reverse engineering how games tick</text></g>

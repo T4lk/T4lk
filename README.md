@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg?v=2" alt="T4lk" width="100%" />
+  <img src="assets/banner.svg?v=3" alt="Talk" width="100%" />
 </p>
 
 <p align="center">
@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/T4lk/noxx"><img src="assets/nowplaying.svg?v=2" alt="now building: noxx" width="100%" /></a>
+  <a href="https://github.com/T4lk/noxx"><img src="assets/nowplaying.svg?v=3" alt="now building: noxx" width="100%" /></a>
 </p>
 
 ```rust
-let t4lk = Dev {
+let talk = Dev {
     writes: ["Rust", "C++"],
     likes:  [
         "snappy native UIs",

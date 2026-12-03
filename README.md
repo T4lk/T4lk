@@ -16,7 +16,7 @@
 ```rust
 let t4lk = Dev {
     writes: ["Rust", "C++"],
-    likes:  ["native UIs that feel instant", "audio DSP", "game internals"],
+    likes:  ["snappy native UIs", "audio", "game internals"],
     runs:   "Arch Linux",
     status: Status::Shipping,
 };

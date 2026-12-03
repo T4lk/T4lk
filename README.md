@@ -17,9 +17,3 @@
 
 **[noxx](https://github.com/T4lk/noxx)** — a fast desktop music player for SoundCloud, YouTube and YouTube Music.
 Moving it from Tauri to a native [GPUI](https://www.gpui.rs/) shell with its own symphonia + cpal audio engine.
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=T4lk&layout=compact&hide_border=true&theme=transparent" height="140" />
-</p>
